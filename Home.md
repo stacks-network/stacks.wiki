@@ -1,1 +1,1 @@
-Welcome to the Blockstack wiki!
+Moved: see https://docs.blockstack.org instead.
