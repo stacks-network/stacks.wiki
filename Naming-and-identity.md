@@ -1,0 +1,1 @@
+Moved to: https://docs.blockstack.org/naming-services/overview
